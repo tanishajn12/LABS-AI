@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Prediction Evaluator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Clothing Prediction Evaluator</h1>
+        <p>Enter your predicted clothing items, separated by commas (e.g., "blue shirt, jeans, boots").</p>
+
+        <div class="input-section">
+            <label for="studentPrediction">Your Predicted Outfit:</label>
+            <input type="text" id="studentPrediction" placeholder="e.g., blue shirt, jeans, black shoes">
+            <button onclick="submitPrediction()">Evaluate Prediction</button>
+        </div>
+
+        <div id="results" class="results-section">
+            <h2>Evaluation Results</h2>
+            <div id="originalPredictionDisplay"></div>
+            <div id="correctedOutfitDisplay"></div>
+            <div id="accuracyScoreDisplay"></div>
+            <div id="accuracyExplanationDisplay"></div>
+        </div>
+
+        <div class="inventory-section">
+            <h2>Our Fashion Inventory (for comparison)</h2>
+            <ul id="inventoryList"></ul>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
